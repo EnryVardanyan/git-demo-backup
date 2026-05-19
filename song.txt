@@ -2,5 +2,3 @@ Sword and spear
 wall of shields
 standing strong
 ----------
-new line
-another line
